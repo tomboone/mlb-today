@@ -40,3 +40,4 @@ jobs:
     uses: neuroticsasquat-ch/workflows/.github/workflows/image-publish.yml@v1
     with:
       image: ghcr.io/tomboone/mlb-today
+# release check v1.1.0
